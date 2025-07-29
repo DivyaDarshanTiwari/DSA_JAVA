@@ -53,5 +53,6 @@ public class infix_postfix {
         String str = sc.nextLine();
         String ans = postFixer(str);
         System.out.println(ans);
+        sc.close();
     }
 }
